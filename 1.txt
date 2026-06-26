@@ -1,0 +1,21 @@
+Konsol orqali ishlaydigan kutubxona tizimini OOP yordamida yarating. Tizim kitoblarni, a'zolarni va kitob olish/qaytarish jarayonini boshqarsin.
+Talab qilinadigan classlar:
+1. Kitob
+
+Atributlari: nomi, muallif, inventar_raqami, band (boshlang'ich False — kitob hozir kimdadir yoki yo'qligini bildiradi). malumot() metodi kitob haqidagi to'liq ma'lumotni va bandlik holatini chiroyli ko'rinishda qaytarsin.
+2. Azo (a'zo / foydalanuvchi)
+
+Atributlari: ism, azo_raqami, olingan_kitoblar (bo'sh ro'yxat). Bir a'zo bir vaqtning o'zida ko'pi bilan 3 ta kitob olishi mumkin. kitoblarim() metodi a'zo qo'lidagi kitoblar ro'yxatini chiqarsin.
+3. Kutubxona
+
+Atributlari: barcha kitoblar ro'yxati, barcha a'zolar ro'yxati. Quyidagi metodlarni qo'shing:
+
+kitob_qoshish(kitob) — kutubxonaga yangi kitob qo'shadi.
+azo_qoshish(azo) — yangi a'zo ro'yxatdan o'tkazadi.
+kitob_berish(azo_raqami, inventar_raqami) — a'zoga kitob beradi. Quyidagi holatlarni tekshirsin: kitob band bo'lsa bermasin; a'zoda allaqachon 3 ta kitob bo'lsa bermasin; mos a'zo yoki kitob topilmasa xato chiqarsin. Hammasi joyida bo'lsa: kitobni band qilsin, a'zoning ro'yxatiga qo'shsin va tasdiq xabarini chiqarsin.
+kitob_qaytarish(azo_raqami, inventar_raqami) — kitobni qaytaradi: bandlikni bekor qilsin, a'zo ro'yxatidan o'chirsin.
+mavjud_kitoblar() — hozir band bo'lmagan (olish mumkin bo'lgan) kitoblar ro'yxatini chiqarsin.
+
+Sinov stsenariysi (main qism):
+
+Kamida 5 ta kitob va 2 ta a'zo yarating. Quyidagilarni tekshiring: bir a'zoga 3 ta kitob berib, 4-chisini olishga urinib ko'ring (rad etilishi kerak). Band kitobni boshqa a'zoga berishga urinib ko'ring (rad etilishi kerak). Bitta kitobni qaytarib, keyin boshqa a'zoga bering. Oxirida mavjud kitoblar ro'yxatini chiqaring.
